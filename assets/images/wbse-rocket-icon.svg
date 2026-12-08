@@ -1,0 +1,94 @@
+<svg viewBox="0 0 100 100" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<defs>
+		<linearGradient id="wbseMarkBg" x1="12%" y1="8%" x2="88%" y2="92%">
+			<stop offset="0%" stop-color="#6739B7"></stop>
+			<stop offset="35%" stop-color="#5B3BE8"></stop>
+			<stop offset="70%" stop-color="#3B82F6"></stop>
+			<stop offset="100%" stop-color="#06B6D4"></stop>
+		</linearGradient>
+		<linearGradient id="wbseMarkTopRim" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6"></stop>
+			<stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.1"></stop>
+			<stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"></stop>
+		</linearGradient>
+		<linearGradient id="wbseMarkFoldShadow" x1="0%" y1="100%" x2="100%" y2="0%">
+			<stop offset="0%" stop-color="#0F172A" stop-opacity="0.35"></stop>
+			<stop offset="100%" stop-color="#0F172A" stop-opacity="0"></stop>
+		</linearGradient>
+		<linearGradient id="wbseMarkRocketBody" x1="20%" y1="10%" x2="80%" y2="90%">
+			<stop offset="0%" stop-color="#FFFFFF"></stop>
+			<stop offset="45%" stop-color="#F8FAFC"></stop>
+			<stop offset="80%" stop-color="#EDE9FE"></stop>
+			<stop offset="100%" stop-color="#DDD6FE"></stop>
+		</linearGradient>
+		<linearGradient id="wbseMarkLeftWing" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#8B5CF6"></stop>
+			<stop offset="100%" stop-color="#4F46E5"></stop>
+		</linearGradient>
+		<linearGradient id="wbseMarkRightWing" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#7C3AED"></stop>
+			<stop offset="100%" stop-color="#3730A3"></stop>
+		</linearGradient>
+		<radialGradient id="wbseMarkWindow" cx="40%" cy="35%" r="65%">
+			<stop offset="0%" stop-color="#38BDF8"></stop>
+			<stop offset="55%" stop-color="#0284C7"></stop>
+			<stop offset="100%" stop-color="#1E1B4B"></stop>
+		</radialGradient>
+		<linearGradient id="wbseMarkGoldStar" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#FEF08A"></stop>
+			<stop offset="30%" stop-color="#FDE047"></stop>
+			<stop offset="70%" stop-color="#F59E0B"></stop>
+			<stop offset="100%" stop-color="#D97706"></stop>
+		</linearGradient>
+		<linearGradient id="wbseMarkFlameOuter" x1="50%" y1="0%" x2="50%" y2="100%">
+			<stop offset="0%" stop-color="#FDE047"></stop>
+			<stop offset="35%" stop-color="#F97316"></stop>
+			<stop offset="75%" stop-color="#EF4444"></stop>
+			<stop offset="100%" stop-color="#DC2626" stop-opacity="0"></stop>
+		</linearGradient>
+		<linearGradient id="wbseMarkFlameInner" x1="50%" y1="0%" x2="50%" y2="100%">
+			<stop offset="0%" stop-color="#FFFFFF"></stop>
+			<stop offset="45%" stop-color="#FEF08A"></stop>
+			<stop offset="100%" stop-color="#F59E0B" stop-opacity="0.3"></stop>
+		</linearGradient>
+		<filter id="wbseMarkRocketGlow" x="-20%" y="-20%" width="140%" height="140%">
+			<feDropShadow dx="-1" dy="2" stdDeviation="2.5" flood-color="#1e1b4b" flood-opacity="0.35"></feDropShadow>
+		</filter>
+		<filter id="wbseStarGlow" x="-30%" y="-30%" width="160%" height="160%">
+			<feDropShadow dx="0" dy="0" stdDeviation="1.5" flood-color="#f59e0b" flood-opacity="0.6"></feDropShadow>
+		</filter>
+	</defs>
+	<rect x="4" y="4" width="92" height="92" rx="26" fill="url(#wbseMarkBg)"></rect>
+	<rect x="4" y="4" width="92" height="92" rx="26" stroke="url(#wbseMarkTopRim)" stroke-width="1.5"></rect>
+	<path d="M 4 72 C 4 85.25 14.75 96 28 96 L 28 77 C 28 74.24 25.76 72 23 72 Z" fill="#E2E8F0" opacity="0.95"></path>
+	<path d="M 4 72 L 28 96 L 28 72 Z" fill="url(#wbseMarkFoldShadow)"></path>
+	<path d="M 27 20 Q 27 24 31 24 Q 27 24 27 28 Q 27 24 23 24 Q 27 24 27 20 Z" fill="#FFFFFF" opacity="0.9"></path>
+	<path d="M 83 40 Q 83 43 86 43 Q 83 43 83 46 Q 83 43 80 43 Q 83 43 83 40 Z" fill="#FFFFFF" opacity="0.85"></path>
+	<g transform="translate(51, 51) rotate(45)" filter="url(#wbseMarkRocketGlow)">
+		<path d="M -5.5 15 C -8.5 22 -7.5 28 0 39 C 7.5 28 8.5 22 5.5 15 Z" fill="url(#wbseMarkFlameOuter)"></path>
+		<path d="M -3 15 C -4.5 20 -3.5 24 0 30 C 3.5 24 4.5 20 3 15 Z" fill="url(#wbseMarkFlameInner)"></path>
+		<circle cx="0" cy="43" r="1.5" fill="#FEF08A" opacity="0.8"></circle>
+		<circle cx="-3" cy="34" r="1" fill="#FDE047" opacity="0.6"></circle>
+		<circle cx="3" cy="35" r="1" fill="#FDE047" opacity="0.6"></circle>
+		<path d="M -9 2 C -15 3 -20.5 10 -22 18 C -16.5 17 -11 16.5 -7.5 14.5 Z" fill="url(#wbseMarkLeftWing)"></path>
+		<path d="M -9 2 C -15 3 -20.5 10 -22 18" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.6"></path>
+		<path d="M 9 2 C 15 3 20.5 10 22 18 C 16.5 17 11 16.5 7.5 14.5 Z" fill="url(#wbseMarkRightWing)"></path>
+		<path d="M 9 2 C 15 3 20.5 10 22 18" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.4"></path>
+		<path d="M -5 14 L -4 17.5 L 4 17.5 L 5 14 Z" fill="#64748B"></path>
+		<line x1="-4" y1="17.5" x2="4" y2="17.5" stroke="#FDE047" stroke-width="0.8"></line>
+		<path d="M 0 -29 C -5.5 -22.5 -11 -10 -11 1.5 C -11 8.5 -8.5 14.5 -8 14.5 C -2.5 16 2.5 16 8 14.5 C 8.5 14.5 11 8.5 11 1.5 C 11 -10 5.5 -22.5 0 -29 Z" fill="url(#wbseMarkRocketBody)" stroke="#FFFFFF" stroke-width="1.2"></path>
+		<path d="M 0 -28 C -4.5 -22 -9.5 -10 -9.5 1.5 C -9.5 7.5 -7.5 13 -7 13.5 C -3 14.5 0 14.5 0 14.5 Z" fill="#FFFFFF" opacity="0.4"></path>
+		<path d="M 0 -29 C -2.6 -25.5 -5.2 -19.5 -6.2 -14.5 C -2 -15.8 2 -15.8 6.2 -14.5 C 5.2 -19.5 2.6 -25.5 0 -29 Z" fill="url(#wbseMarkLeftWing)"></path>
+		<path d="M 0 -29 C -2.6 -25.5 -5.2 -19.5 -6.2 -14.5" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.6"></path>
+		<path d="M -1.2 4 L 1.2 4 L 1.5 15 L -1.5 15 Z" fill="#6366F1" opacity="0.85" rx="0.8"></path>
+		<circle cx="0" cy="-5" r="6" fill="#FFFFFF"></circle>
+		<circle cx="0" cy="-5" r="5" fill="#E2E8F0"></circle>
+		<circle cx="0" cy="-5" r="4.2" fill="url(#wbseMarkWindow)"></circle>
+		<path d="M -2.2 -7 C -0.8 -7.8 0.8 -7.8 2.2 -7 C 1.2 -6.2 -1.2 -6.2 -2.2 -7 Z" fill="#FFFFFF" opacity="0.9"></path>
+		<circle cx="-1.5" cy="-5.8" r="0.8" fill="#FFFFFF" opacity="0.95"></circle>
+	</g>
+	<g filter="url(#wbseStarGlow)">
+		<path d="M 74 12 Q 74 24 86 24 Q 74 24 74 36 Q 74 24 62 24 Q 74 24 74 12 Z" fill="url(#wbseMarkGoldStar)"></path>
+		<circle cx="74" cy="24" r="1.5" fill="#FFFFFF"></circle>
+	</g>
+</svg>

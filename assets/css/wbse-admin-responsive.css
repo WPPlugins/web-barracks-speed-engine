@@ -1,0 +1,318 @@
+/* Web Barracks Speed Engine - Fully Responsive Across All Plugin Pages */
+
+/* ==========================================================================
+   1. LARGE DESKTOPS / WIDE SCREENS (<= 1350px)
+   ========================================================================== */
+@media (max-width: 1350px) {
+	.wbse-presets-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 16px;
+	}
+}
+
+/* ==========================================================================
+   2. DESKTOP / MEDIUM SCREENS (<= 1100px)
+   ========================================================================== */
+@media (max-width: 1100px) {
+	.wbse-stats-row {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 14px;
+	}
+
+	.wbse-sidebar {
+		width: 240px;
+	}
+
+	.wbse-tab {
+		padding: 11px 14px;
+	}
+
+	.wbse-tab-title {
+		font-size: 12px;
+	}
+
+	.wbse-tab-desc {
+		font-size: 11px;
+	}
+}
+
+/* ==========================================================================
+   3. TABLETS & NARROW DESKTOPS (<= 992px)
+   ========================================================================== */
+@media (max-width: 992px) {
+	.wbse-topbar {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 16px;
+		padding: 18px 20px;
+	}
+
+	.wbse-top-actions {
+		width: 100%;
+		justify-content: flex-start;
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+
+	.wbse-grid,
+	.wbse-split,
+	.wbse-facts {
+		grid-template-columns: 1fr;
+		gap: 16px;
+	}
+
+	.wbse-insights-summary-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.wbse-insights-device-scores {
+		flex-direction: column;
+	}
+}
+
+/* ==========================================================================
+   4. WORDPRESS MOBILE BREAKPOINT (<= 782px)
+   ========================================================================== */
+@media (max-width: 782px) {
+	.wbse-setting-card--pro .wbse-setting-card-head {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 14px;
+	}
+
+	.wbse-setting-card--pro .wbse-btn-pro-unlock {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.wbse-wrap {
+		width: calc(100% - 10px);
+		margin: 10px 10px 30px 0;
+	}
+
+	.wbse-title {
+		font-size: 17px;
+	}
+
+	/* Two-column layout becomes vertical stack */
+	.wbse-layout {
+		flex-direction: column;
+		gap: 14px;
+	}
+
+	/* Mobile navigation toggle bar */
+	.wbse-mobile-nav-bar {
+		display: block;
+	}
+
+	/* Left sidebar is collapsed by default on mobile */
+	.wbse-sidebar {
+		width: 100%;
+		position: static;
+		display: none;
+		margin-bottom: 8px;
+	}
+
+	.wbse-sidebar.is-open {
+		display: block;
+		animation: wbseFadeIn 0.2s ease;
+	}
+
+	.wbse-sidebar-inner {
+		max-height: 380px;
+		border-radius: var(--wbse-element-radius);
+	}
+
+	.wbse-main {
+		width: 100%;
+	}
+
+	.wbse-card,
+	.wbse-topbar {
+		border-radius: 12px;
+		padding: 16px;
+	}
+
+	.wbse-stats-row {
+		grid-template-columns: 1fr;
+		gap: 12px;
+	}
+
+	.wbse-presets-grid {
+		grid-template-columns: 1fr;
+		gap: 14px;
+	}
+
+	.wbse-db-grid {
+		grid-template-columns: 1fr;
+		gap: 12px;
+	}
+
+	.wbse-section-head {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 10px;
+	}
+
+	.wbse-setting-row {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 14px;
+		padding: 14px 16px;
+	}
+
+	.wbse-setting-control {
+		width: 100%;
+		display: flex;
+		justify-content: flex-start;
+	}
+
+	/* Ensure form tables and data tables scroll cleanly without viewport overflow */
+	.wbse-table-container,
+	.wbse-table-wrap,
+	.wbse-matrix-wrap {
+		width: 100%;
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	.wbse-form-table th,
+	.wbse-form-table td {
+		display: block;
+		width: 100%;
+		padding: 8px 0;
+	}
+
+	.wbse-action-item {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 8px;
+	}
+
+	/* PageSpeed Insights Toolbar */
+	.wbse-insights-toolbar {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 14px;
+	}
+
+	.wbse-insights-search-tools {
+		width: 100%;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 10px;
+	}
+
+	.wbse-search-input-wrap,
+	.wbse-search-input-wrap input#wbse-insights-search-input {
+		width: 100% !important;
+	}
+
+	.wbse-insights-scan-bar {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 10px;
+	}
+
+	.wbse-insights-scan-input {
+		width: 100% !important;
+	}
+
+	.wbse-insights-scan-actions {
+		width: 100%;
+		display: flex;
+		gap: 8px;
+	}
+
+	.wbse-insights-scan-actions button {
+		flex: 1;
+		justify-content: center;
+	}
+
+	/* Responsive Table Overflows */
+	.wbse-insights-table-wrap {
+		width: 100%;
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	/* Full-width inputs and nice-select on small screens */
+	.wbse-wrap select,
+	.nice-select {
+		width: 100% !important;
+		max-width: 100% !important;
+	}
+
+	.wbse-textarea,
+	.wbse-code-input {
+		width: 100% !important;
+		box-sizing: border-box;
+	}
+
+	/* Modal Hero & Device Switcher on Mobile */
+	.wbse-modal-hero {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 14px;
+	}
+
+	.wbse-modal-device-switcher {
+		width: 100%;
+	}
+
+	.wbse-modal-device-switcher .wbse-segmented-control {
+		width: 100%;
+		display: flex;
+	}
+
+	.wbse-modal-device-switcher .wbse-segment {
+		flex: 1;
+		justify-content: center;
+		padding: 8px 12px;
+	}
+}
+
+/* ==========================================================================
+   5. SMALL MOBILE PHONES (<= 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+	.wbse-topbar {
+		padding: 14px;
+	}
+
+	.wbse-mark {
+		width: 40px;
+		height: 40px;
+		border-radius: 10px;
+	}
+
+	.wbse-top-actions .wbse-btn {
+		flex: 1 1 100%;
+		justify-content: center;
+	}
+
+	.wbse-brand-line {
+		gap: 6px;
+	}
+
+	.wbse-pill {
+		font-size: 11px;
+		padding: 2px 8px;
+	}
+
+	.wbse-tab {
+		padding: 12px 14px;
+	}
+
+	.wbse-tab-title {
+		font-size: 12px;
+	}
+
+	.wbse-tab-desc {
+		font-size: 11px;
+	}
+
+	.wbse-insights-summary-grid {
+		grid-template-columns: 1fr;
+	}
+}
